@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms otter_fluid_liquidity_reentrancy_blocked
+#print axioms otter_fluid_liquidity_underpaid_rejected
+#print axioms otter_fluid_liquidity_zero_owner_rejected
+#print axioms otter_fluid_liquidity_mint_preserves_cap
+#print axioms otter_fluid_liquidity_mint_conserves_supply_diff
+end LeanVerify
