@@ -1,12 +1,9 @@
+-- Grounded in otter-fluid-liquidity (contracts/QmoosaLaunchpadToken.sol, src/qmoosa_core/agentic_chatbots.py, src/qmoosa_core/conway.py, src/qmoosa_core/multiwallet_qr.py)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def otter_fluid_liquidityUnitCostWei : Nat := 100000
+def otter_fluid_liquidityMaxCap : Nat := 10000
+def otter_fluid_liquidityDecimals : Nat := 18
+inductive OtterFluidLiquidityErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
